@@ -13,6 +13,7 @@ from image_processing import (
     rotation,
     resizing,
     inversion
+    reverse
 )
 
 
